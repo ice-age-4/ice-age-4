@@ -16,7 +16,7 @@ Author: Idan
 - 🎓 3rd-year **Computer Science** student at the **Open University of Israel**  
 - 💡 Passionate about **low-level programming** and **algorithms**  
 - 🔧 Strong in **C**, **Java (JavaFX)**
-- 🧠 Currently learning **Database System Concepts**, **Python**, **Biological computation** and **Flutter & Dart**  
+- 🧠 Currently learning **Database System Concepts**,  **Biological computation**, **Python** and **Flutter & Dart**  
 - 🌱 Always eager to learn and implement new programming concepts
 
 ---
