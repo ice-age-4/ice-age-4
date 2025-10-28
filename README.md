@@ -32,11 +32,11 @@ Author: Idan
 ### 📌 Pinned Projects
 
 #### 🧩 [Assembler](https://github.com/ice-age-4/Assembler)
-> Academic **multi-pass assembler** written in ANSI C for a custom assembly language.  
+> Academic **assembler** written in ANSI C for a custom assembly language.  
 > Implements **symbol tables**, **addressing methods**, and **binary encoding** logic.
 
 **Tech:** `C` • `Linked Lists` • `File I/O` • `System Programming`  
-**Highlights:** Built from scratch, three-pass design, extensive debugging and validation.
+**Highlights:** Built from scratch, two-pass design, extensive debugging and validation.
 
 
 ---
