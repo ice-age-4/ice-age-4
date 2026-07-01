@@ -3,40 +3,47 @@
 Author: Idan
 -->
 
-<h1 align="center">Hey there 👋, I'm Idan!</h1>
+<h1 align="center">Hey, I'm Idan 👋</h1>
 
 <p align="center">
-  🎓 Computer Science Student • 💻 Software Enthusiast • 🚀 Future Engineer
+  <b>🎓 Computer Science Student | ⚙️ Low-Level & Systems Programming | 🧠 Algorithms</b>
 </p>
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🎓 3rd-year **Computer Science** student at the **Open University of Israel**  
-- 💡 Passionate about **low-level programming** and **algorithms**  
-- 🔧 Strong in **C**, **Java (JavaFX)**
-- 🧠 Currently learning **Database System Concepts**,  **Biological computation**, **Python** and **Flutter & Dart**  
-- 🌱 Always eager to learn and implement new programming concepts
+I am a Computer Science student at the **Open University of Israel** (Expected Graduation: July 2027) with a deep passion for software architecture and algorithmic design, driven by a strong curiosity to understand how software works "under the hood". 
+
+For me, software engineering is about understanding systems fundamentally—from low-level execution mechanics to high-level system design. I enjoy breaking down complex specs into decoupled, highly modular components, always aiming to write generic code that is clean, readable, and built for future scalability.
+
+
+- 🏗️ **Software Architecture:** Whether working close to the metal in C/C++ or designing abstract systems, my focus is always on strict role separation and bulletproof system logic.
+- 🧬 **Algorithmic Thinking:** I genuinely enjoy the mathematical rigor behind analyzing algorithms, optimizing data structures, solving logical puzzles and balancing performance trade-offs.
+- 🌱 **Currently Building:** A custom **Thread Pool in C++** to dive deep into multi-threading, concurrency models, and synchronization mechanics.
 
 ---
 
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,java,bash,linux,git,vscode,idea" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,bash,linux,git,github" />
 </p>
 
 ---
 
-### 📌 Pinned Projects
+### 📌 Featured Projects
 
-#### 🧩 [Assembler](https://github.com/ice-age-4/Assembler)
-> Academic **assembler** written in ANSI C for a custom assembly language.  
-> Implements **symbol tables**, **addressing methods**, and **binary encoding** logic.
+#### 🧩 [Two-Pass Assembler](https://github.com/ice-age-4/Assembler)
+> A complete assembler written in strictly compliant ANSI C. 
+> Translates custom assembly language into binary machine code through a robust two-pass architecture.
 
-**Tech:** `C` • `Linked Lists` • `File I/O` • `System Programming`  
-**Highlights:** Built from scratch, two-pass design, extensive debugging and validation.
+**Tech:** `C` • `Data Structures` • `Memory Management` • `CI/CD (GitHub Actions)`  
+   
+**Highlights:** 
+* Custom macro pre-processor and dynamic symbol table management.
+* Strict memory safety with zero-leak teardown protocols.
+* Fully integrated automated regression testing and cross-platform build system.
 
 
 ---
@@ -50,5 +57,8 @@ Author: Idan
 ---
 
 <p align="center">
-  ⭐ "Simplicity is the soul of efficiency." — Austin Freeman
+  ⭐ <i>"Simplicity is the soul of efficiency." — Austin Freeman</i>
 </p>
+
+
+
